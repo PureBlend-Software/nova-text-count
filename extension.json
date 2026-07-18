@@ -1,0 +1,39 @@
+{
+    "identifier": "com.pureblendsoftware.textcount",
+    "name": "Text Count",
+    "organization": "PureBlend Software",
+    "description": "A live sidebar showing the character, word, and line count of the current document and selection, plus a Document Statistics command. Provided \"as is.\" Use at your own risk.",
+    "version": "1.0",
+    "categories": ["sidebars"],
+    "license": "MIT",
+    "repository": "https://github.com/PureBlend-Software/nova-text-count",
+    "bugs": "https://github.com/PureBlend-Software/nova-text-count/issues",
+    "main": "main.js",
+    "activationEvents": ["*"],
+    "sidebars": [
+        {
+            "id": "com.pureblendsoftware.textcount.sidebar",
+            "name": "Text Count",
+            "smallImage": "sidebar-small",
+            "smallSelectedImage": "sidebar-small-selected",
+            "largeImage": "sidebar-medium",
+            "largeSelectedImage": "sidebar-medium-selected",
+            "sections": [
+                {
+                    "id": "com.pureblendsoftware.textcount.counts",
+                    "name": "Text Count",
+                    "placeholderText": "Open a document to see its counts."
+                }
+            ]
+        }
+    ],
+    "commands": {
+        "editor": [
+            {
+                "title": "Document Statistics",
+                "command": "com.pureblendsoftware.textcount.stats",
+                "shortcut": "ctrl-shift-3"
+            }
+        ]
+    }
+}
